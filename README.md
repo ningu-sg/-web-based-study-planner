@@ -69,3 +69,4 @@ This project was developed as part of a **Web Development Internship Task**.
 ---
 
 ## 📎 GitHub Repository
+https://github.com/ningu-sg/-web-based-study-planner
